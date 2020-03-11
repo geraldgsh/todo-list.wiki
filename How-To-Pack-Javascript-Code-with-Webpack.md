@@ -1,8 +1,8 @@
-What is Webpack?
+## What is Webpack?
 
 Webpack is a module bundler for JavaScript as well as HTML applications. It grabs modular pieces of code compartmentalized in folders. Followed by reconstituting them into a compiled form. Then it's read as a whole by the application. You must be thinking, "Why break up a working code?" As your code scales, so does its complexity. Finding a correlation between each block becomes a challenge.<br>
 
-![](https://webpack.github.io/assets/what-is-webpack.png)
+![](https://github.com/geraldgsh/todo-list/blob/master/dist/media/webpack.png)
 
 Hence Webpack was conceived to offer the following benefits;<br>
 
